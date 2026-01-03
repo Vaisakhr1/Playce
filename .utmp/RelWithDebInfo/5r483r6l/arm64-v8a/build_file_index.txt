@@ -1,0 +1,2 @@
+C:\Users\cspka\OneDrive\Desktop\vaisakh\ARtracking\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\cspka\OneDrive\Desktop\vaisakh\ARtracking\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
